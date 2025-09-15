@@ -1,0 +1,25 @@
+meta {
+  name: Salvar Mercadoria
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:8080/api/mercadoria
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "nome":"Feijão",
+    "preco":7.99,
+    "quantidade": 2,  
+    "categoria": {"id": "a46704de-4859-4dd1-80e1-48c254f037b9"},
+    "fornecedor":{"id": "723e85b4-19a8-41b5-9e06-de05ecf74908"}  
+  }
+}
+
+settings {
+  encodeUrl: true
+}

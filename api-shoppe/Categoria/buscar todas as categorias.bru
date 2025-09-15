@@ -1,0 +1,15 @@
+meta {
+  name: buscar todas as categorias
+  type: http
+  seq: 1
+}
+
+get {
+  url: http://localhost:8080/api/categoria
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}
